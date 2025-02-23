@@ -15,3 +15,12 @@
 
 ![image](https://github.com/user-attachments/assets/01ba6671-77a8-4ad7-b4cb-c6ed97e8a1b7)
 
+5.Git branch : 
+
+![Screenshot 2025-02-23 143318](https://github.com/user-attachments/assets/1744b038-89a9-4175-8663-3aa7ea11852c)
+
+6.Git push method : 
+
+![Screenshot 2025-02-23 144624](https://github.com/user-attachments/assets/333629d8-0479-4711-89a4-a8b22903cab8)
+
+
