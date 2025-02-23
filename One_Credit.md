@@ -2,3 +2,8 @@
 
 
 ![image](https://github.com/user-attachments/assets/260f33ba-fd23-42f5-a063-c64c404cd96c)
+
+2.Git init  :
+
+![Screenshot 2025-02-23 123703](https://github.com/user-attachments/assets/05b6739e-e929-4dfd-9b34-75915ec5f63b)
+
