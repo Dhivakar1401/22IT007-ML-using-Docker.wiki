@@ -7,3 +7,8 @@
 
 ![Screenshot 2025-02-23 123703](https://github.com/user-attachments/assets/05b6739e-e929-4dfd-9b34-75915ec5f63b)
 
+3.Git Add and Commit :
+
+![Screenshot 2025-02-23 125604](https://github.com/user-attachments/assets/d3a403bf-3acb-4ded-8695-94ab9ff9dc22)
+
+
