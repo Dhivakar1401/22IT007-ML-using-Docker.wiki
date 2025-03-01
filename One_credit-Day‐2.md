@@ -34,4 +34,9 @@
 
 ![image](https://github.com/user-attachments/assets/8ba86986-8122-496c-8ea4-5ae72385751d)
 
+10.Docker login:
+
+![image](https://github.com/user-attachments/assets/f4bd0d64-1bd9-4540-ad6e-291d5f1a0415)
+
+
 
