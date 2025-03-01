@@ -5,3 +5,7 @@
 2.Docker Image:
 
 ![Screenshot 2025-03-01 105110](https://github.com/user-attachments/assets/0d84bf07-5852-44b7-98fa-e047e0bda212)
+
+3.Image pull:
+
+![image](https://github.com/user-attachments/assets/363d1925-841e-4654-b027-92c351f57533)
