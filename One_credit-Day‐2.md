@@ -18,3 +18,8 @@
 
 ![image](https://github.com/user-attachments/assets/4736fb99-f55c-40fd-a491-80b29070b952)
 
+6.Docker ps and rm container:
+
+![image](https://github.com/user-attachments/assets/16239473-4e33-425d-bdec-a295e0c58088)
+
+
