@@ -9,3 +9,7 @@
 3.Image pull:
 
 ![image](https://github.com/user-attachments/assets/363d1925-841e-4654-b027-92c351f57533)
+
+4.Delete Image:
+
+![image](https://github.com/user-attachments/assets/5ce08aef-8f10-464f-bc3f-e43522677db2)
