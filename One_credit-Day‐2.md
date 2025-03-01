@@ -42,5 +42,9 @@
 
 ![image](https://github.com/user-attachments/assets/2b855f37-0e64-477d-8f3d-56ae36dd1fd1)
 
+12.Python code:
+
+![image](https://github.com/user-attachments/assets/6e37ecbd-696c-4091-a848-c4d7b5a1a86c)
+
 
 
