@@ -22,4 +22,11 @@
 
 ![image](https://github.com/user-attachments/assets/16239473-4e33-425d-bdec-a295e0c58088)
 
+7.Docker pull Images:
+
+![image](https://github.com/user-attachments/assets/6138398a-7049-4736-92ef-087d835f5603)
+
+8.Docker pull and image ls:
+
+![image](https://github.com/user-attachments/assets/50f9b64e-e5c9-47cb-8f11-d2b7070aa8a3)
 
