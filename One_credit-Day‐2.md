@@ -38,5 +38,9 @@
 
 ![image](https://github.com/user-attachments/assets/f4bd0d64-1bd9-4540-ad6e-291d5f1a0415)
 
+11.Docker logout:
+
+![image](https://github.com/user-attachments/assets/2b855f37-0e64-477d-8f3d-56ae36dd1fd1)
+
 
 
