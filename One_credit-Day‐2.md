@@ -13,3 +13,8 @@
 4.Delete Image:
 
 ![image](https://github.com/user-attachments/assets/5ce08aef-8f10-464f-bc3f-e43522677db2)
+
+5.Docker rum Image name:
+
+![image](https://github.com/user-attachments/assets/4736fb99-f55c-40fd-a491-80b29070b952)
+
