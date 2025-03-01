@@ -30,3 +30,8 @@
 
 ![image](https://github.com/user-attachments/assets/50f9b64e-e5c9-47cb-8f11-d2b7070aa8a3)
 
+9.Check status:
+
+![image](https://github.com/user-attachments/assets/8ba86986-8122-496c-8ea4-5ae72385751d)
+
+
