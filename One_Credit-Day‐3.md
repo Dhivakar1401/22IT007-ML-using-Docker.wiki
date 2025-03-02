@@ -9,3 +9,7 @@
 3.Image push to docker hub:
 
 ![image](https://github.com/user-attachments/assets/84e795d6-d268-443a-becd-60ea095b41e1)
+
+4.Pushed Image:
+
+![image](https://github.com/user-attachments/assets/d2237efd-16b8-430d-8047-c2b3eaf7ae04)
