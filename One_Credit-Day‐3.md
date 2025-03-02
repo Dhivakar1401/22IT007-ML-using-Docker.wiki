@@ -5,3 +5,7 @@
 2.convert the python code to docker image:
 
 ![Screenshot 2025-03-02 113722](https://github.com/user-attachments/assets/42f0ca45-3ef6-4f7d-91cd-f7f9453cfec4)
+
+3.Image push to docker hub:
+
+![image](https://github.com/user-attachments/assets/84e795d6-d268-443a-becd-60ea095b41e1)
